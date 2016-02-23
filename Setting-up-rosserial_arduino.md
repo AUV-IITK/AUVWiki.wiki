@@ -12,7 +12,8 @@
 ## Install ros_lib into the Arduino Environment:
 
 In the steps below, sketchbook is the directory where the Linux Arduino environment saves your sketches. Typically this is a directory called sketchbook in your home directory.
-Note: you have to delete libraries/ros_lib in order to regenerate as its existence causes an error.
+
+<b>Note</b>: you have to delete libraries/ros_lib in order to regenerate as its existence causes an error.
 
     cd <sketchbook>/libraries
     rm -rf ros_lib
