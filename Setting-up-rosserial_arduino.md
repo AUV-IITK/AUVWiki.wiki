@@ -22,3 +22,7 @@ Note: you have to delete libraries/ros_lib in order to regenerate as its existen
 After install you should see ros_lib in the arduino IDE:
 
 ![ros_lib_arduino](http://wiki.ros.org/rosserial_arduino/Tutorials/Arduino%20IDE%20Setup?action=AttachFile&do=get&target=arduino_ide_examples_screenshot.png)
+
+## Usage
+
+[Official Tutorials](http://wiki.ros.org/rosserial_arduino/Tutorials)
