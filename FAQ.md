@@ -1,0 +1,22 @@
+### apt-get gets stuck on getting header?
+
+Unfortunately iitk network that we have in hostel is ipv4, however apt-get while getting packages prefers ipv6, due to which it remains stuck for sometime before timing out and using ipv4, use the following workaround for prefering ipv4.
+
+    vim /etc/gai.conf
+
+uncomment
+
+    #precedence ::ffff:0:0/96  100
+***
+### how to build just one package instead of all the packages in catkin_ws/src?
+
+instead of `catkin_ws` do `catkin_make --pkg turtlebot`
+***
+### I am getting xyz error in ros?
+Have you run the source command
+
+    source /opt/ros/indigo/setup.sh
+    source ~/catkin_ws/devel/setup.sh
+
+add them to your .bashrc file
+***
