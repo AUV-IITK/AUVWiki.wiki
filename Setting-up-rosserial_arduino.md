@@ -19,6 +19,10 @@ In the steps below, sketchbook is the directory where the Linux Arduino environm
     rm -rf ros_lib
     rosrun rosserial_arduino make_libraries.py .
 
+You can ignore the warning if you encounter it 
+`*** Warning, failed to generate libraries for the following packages: ***
+    urdf_tutorial (missing dependency)`
+ 
 ## Finishing Up
 
 After install you should see ros_lib in the arduino IDE:
