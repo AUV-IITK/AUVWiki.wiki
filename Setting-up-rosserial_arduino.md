@@ -1,5 +1,3 @@
-# Quick starter guide for rosserial_arduino
-
 ## Install Arduino IDE: 
 
     sudo apt-get install arduino
