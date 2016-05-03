@@ -9,10 +9,9 @@ Python code should follow [pep8](http://www.python.org/dev/peps/pep-0008/). Plea
 Use this [python script](http://arachnoid.com/python/beautify_bash_program.html).
 ### Roslint
 All pkgs (except `commons` pkgs which don't have cpp or py code) depend on [roslint](http://wiki.ros.org/roslint) for static code analysis.  
-To fix basic whitespace issues in Cpp files, use astyle.
+To fix basic whitespace issues in Cpp files, use [astyle](http://astyle.sourceforge.net/).
 ``` bash
 sudo apt-get install astyle
-sudo apt-get install [astyle](http://astyle.sourceforge.net/)
 find -regextype egrep -regex '.*\.[ch](pp)?$' -exec astyle '{}' --style=allman --indent=spaces=2 --pad-oper --unpad-paren --pad-header --convert-tabs \;
 ```
 Similarly for python use [pep8ify](https://github.com/spulec/pep8ify)
@@ -20,6 +19,7 @@ Similarly for python use [pep8ify](https://github.com/spulec/pep8ify)
 sudo pip install pep8ify
 pep8ify -nw .
 ```
+[Note - `Utils` directory contains scripts for formatting cpp, python, xml, CmakeList files. Since these are bash scripts I have also added formatting script for bash]
 ***
 # (_Still missing_) Documentation
 We maintain two forms of online documentation for ROS packages:  
