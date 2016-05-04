@@ -31,4 +31,6 @@ uses the ROS [Clock](http://wiki.ros.org/Clock) for time-based routines
 ***
 # Large data files
 Large files (anything over 1MB, really) often don't belong in the auv repositories, especially if they are just used for tests. These large files affect the time that it takes to checkout the repository.
-# (_Still missing_) Naming Convention
+# Naming Convention
+Please refer to [ROS CppStyleGuide](http://wiki.ros.org/CppStyleGuide#Naming) and [ROS Conventions](http://wiki.ros.org/ROS/Patterns/Conventions#Naming_ROS_Resources)
+***
