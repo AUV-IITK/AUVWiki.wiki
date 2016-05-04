@@ -32,5 +32,12 @@ uses the ROS [Clock](http://wiki.ros.org/Clock) for time-based routines
 # Large data files
 Large files (anything over 1MB, really) often don't belong in the auv repositories, especially if they are just used for tests. These large files affect the time that it takes to checkout the repository.
 # Naming Convention
-Please refer to [ROS CppStyleGuide](http://wiki.ros.org/CppStyleGuide#Naming) and [ROS Conventions](http://wiki.ros.org/ROS/Patterns/Conventions#Naming_ROS_Resources)
+Please refer to [ROS CppStyleGuide](http://wiki.ros.org/CppStyleGuide#Naming) and [ROS Conventions](http://wiki.ros.org/ROS/Patterns/Conventions#Naming_ROS_Resources)  
+Other than following ROS naming convention,  
+Topics and nodes should be names keeping in mind the ros namespace. For keeping it noob friendly, global names should be assigned to nodes and topics.  
+Package folder name should be same as package name.  
+Node file name, executable name and ros node name should be same.  
+Dynamic Reconfigure cfg files should be related to what it helps configuring.  
+Action files should be named after what action or task is done through them.  
+Launch files should be named after what state it will launch the nodes in.  
 ***
