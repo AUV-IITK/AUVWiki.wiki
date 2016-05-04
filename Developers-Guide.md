@@ -31,7 +31,7 @@ uses the ROS [Clock](http://wiki.ros.org/Clock) for time-based routines
 ***
 # Large data files
 Large files (anything over 1MB, really) often don't belong in the auv repositories, especially if they are just used for tests. These large files affect the time that it takes to checkout the repository.
-# Naming Convention
+#  (_still missing_) Naming Convention
 Please refer to [ROS CppStyleGuide](http://wiki.ros.org/CppStyleGuide#Naming) and [ROS Conventions](http://wiki.ros.org/ROS/Patterns/Conventions#Naming_ROS_Resources)  
 Other than following ROS naming convention,  
 Topics and nodes should be names keeping in mind the ros namespace. For keeping it noob friendly, global names should be assigned to nodes and topics.  
