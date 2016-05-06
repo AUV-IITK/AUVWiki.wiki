@@ -1,0 +1,1 @@
+[Pre download models to avoid runtime latency](http://machineawakening.blogspot.in/2015/05/how-to-download-all-gazebo-models.html)
