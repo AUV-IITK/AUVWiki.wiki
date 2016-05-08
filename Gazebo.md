@@ -4,4 +4,7 @@
 
 [Preserving environment variables for roslaunch](https://bitbucket.org/osrf/gazebo/pull-requests/1430/preserve-previous-gazebo_model_path-values/diff)
 
-[easier model loading](http://answers.gazebosim.org/question/6568/uri-paths-to-packages-in-the-sdf-model-file/)
+From [this question's comment thread](http://answers.gazebosim.org/question/1940/problem-with-including-a-model/)
+>Ah. Got it. The problem was that I was assuming my_model corresponded to the model name in the model.config file. Instead, as you probably know, it refers to the folder that the model resides in.  
+
+world file should name the folder in which the model.config is, not the model itself.
