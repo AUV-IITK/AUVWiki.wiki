@@ -7,7 +7,7 @@
 ###Security Permissions
 ####(Needed only when Testing in Night Shift)
 * After Getting the Above Application approved, contact the [Office In-Charge] (http://www.iitk.ac.in/dosa/Swimming/) to get the name of the workers who would be staying. 
-* Prepare a application for the Security Officer, IITK :[Sample](https://github.com/AUV-IITK/AUVWiki/blob/master/applications/nightpermission-security.pdf)
+* Prepare a application for the Security Officer, IITK (mentioning the above names):[Sample](https://github.com/AUV-IITK/AUVWiki/blob/master/applications/nightpermission-security.pdf)
 * Make sure to attach a copy of the above approved application.
 
 ####Happy Testing !!
