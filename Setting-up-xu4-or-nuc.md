@@ -8,3 +8,5 @@ for nuc installation is similar to laptop
 
 ## setup workspace
 clone auv repo and run `setup.sh` script
+
+## install avahi daemon for ease in ssh
