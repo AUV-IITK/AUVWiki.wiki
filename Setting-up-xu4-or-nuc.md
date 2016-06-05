@@ -1,12 +1,22 @@
 ## install os
 for xu4 burn img to sd card / emmc card
-for nuc installation is similar to laptop
+[instruction](http://odroid.com/dokuwiki/doku.php?id=en:odroid_flashing_tools)
+for nuc installation is similar to laptop. Boot from a live usb to install os.  
+You can use `sudo tasksel` to choose between desktop environments and easily switch between lubuntu, kubuntu, gnome, lxde.
 
 ## setup openssh server
+`sudo apt-get install openssh-server`
 
 ## install ros and opencv
+For Ros follow instruction on website.
+For opencv use `sudo apt-get install libopencv-dev`
+
+## install other important softwares
+avahi daemon for ease in ssh  
+git, vim, wifi module drivers.
+
+## configure first time config of git, ros
 
 ## setup workspace
 clone auv repo and run `setup.sh` script
-
-## install avahi daemon for ease in ssh
+followed by `build.sh` in utils folder.
