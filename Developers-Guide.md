@@ -10,6 +10,9 @@ All pkgs (except `commons` pkgs which don't have cpp or py code) depend on [rosl
 # (_Still missing_) Documentation
 We maintain two forms of online documentation for ROS packages:  
 _wiki pages_ / External docs: This is the AUVWiki repo. Home for tutorials and other sorts of information. This is mainly for people running your code.  
+In general anything that people need to know outside source i.e. while only running goes in the auv-wiki, anything else goes to package doc. 
+AUV-WIKI will have naming convention, list of packages, list of ros topics, list of action servers, description of each layer, code style, ubuntu, ros, opencv, udev rules, hardware specification, byobu, ssh, ftp, vnc, website jekyll setup, common errors, common mistakes. Add index to wiki.
+
 _auto-generated code documentation_ Internal docs: This is mainly for people integrating with or editing your code. Use [Doxygen](http://wiki.ros.org/Doxygen) while documenting new code.
 ***
 # Source control
