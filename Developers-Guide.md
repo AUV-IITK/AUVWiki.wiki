@@ -25,7 +25,8 @@ We use github issues on auv repo for tracking bugs.
 We use two level of testing:  
 Library: At the library level, we use standard unit-test frameworks. In C++, we use [gtest](http://wiki.ros.org/gtest). In Python, we use [unittest](http://wiki.ros.org/unittest).  
 Message: At the message level, we use [rostest](http://wiki.ros.org/rostest) to set up a system of ROS nodes, run a test node, then tear down the system.  
-ROS has established best [practices and policies](http://wiki.ros.org/UnitTesting) for writing and running tests.
+ROS has established best [practices and policies](http://wiki.ros.org/UnitTesting) for writing and running tests.  
+Auv code is structured in layers, with each layer interacting with the other using `actionlib`. For testing each layer separately we use unit tests nodes which are part of the concerning layer itself.  
 ***
 # (_still missing_) Standardization
 Code should use ROS services, follow guidelines for their use:  
