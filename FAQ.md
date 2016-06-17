@@ -1,3 +1,8 @@
+### how to view image being published on a topic?
+
+`rosrun image_view image_view image:=/camera/image_raw`
+where `/camera/image_raw` is the topic on which image is being published.
+
 ### apt-get gets stuck on getting header?
 
 Unfortunately iitk network that we have in hostel is ipv4, however apt-get while getting packages prefers ipv6, due to which it remains stuck for sometime before timing out and using ipv4, use the following workaround for prefering ipv4.
