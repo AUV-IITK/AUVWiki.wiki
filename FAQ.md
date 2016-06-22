@@ -1,3 +1,7 @@
+###header files not found during "catkin_make" ?
+
+***
+
 ### how to view image being published on a topic?
 
 `rosrun image_view image_view image:=/camera/image_raw`
