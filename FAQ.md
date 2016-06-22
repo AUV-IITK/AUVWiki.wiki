@@ -1,5 +1,8 @@
 ###header files not found during "catkin_make" ?
-
+Do `source ~/catkin_ws/devel/setup.bash`
+Adding this command in `.bashrc` does not always works.
+#Reasons not known
+So we have to do it manually for each tab.
 ***
 
 ### how to view image being published on a topic?
