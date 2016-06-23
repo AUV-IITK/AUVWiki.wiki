@@ -1,9 +1,9 @@
 ###header files not found during "catkin_make" ?
-Do `source ~/catkin_ws/devel/setup.bash`
+First make sure the header file is accesable in the include folders specified in `CMakeList.txt`. If the header is in some other package then make sure your package lists it as dependency in `CMakeList.txt` and `package.xml`  
+If that doesn't work then do `source ~/catkin_ws/devel/setup.bash`
 Adding this command in `.bashrc` does not always works.
 ######Reasons not known
 So we have to do it manually for each terminal.  
-Also make sure the header file is accesable in the include folders specified in `CMakeList.txt`. If the header is in some other package then make sure your package lists it as dependency in `CMakeList.txt` and `package.xml`
 ***
 
 ### how to view image being published on a topic?
