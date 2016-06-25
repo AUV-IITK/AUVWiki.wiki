@@ -4,8 +4,10 @@ for xu4 burn img to sd card / emmc card
 for nuc installation is similar to laptop. Boot from a live usb to install os.  
 You can use `sudo tasksel` to choose between desktop environments and easily switch between lubuntu, kubuntu, gnome, lxde.
 
-## setup openssh server
+## setup openssh server and gui
 `sudo apt-get install openssh-server`
+`sudo apt-get install lubuntu-desktop`
+or run `sudo tasksel` and select options for servers and lubuntu.
 
 ## install ros and opencv
 For Ros follow instruction on website.
