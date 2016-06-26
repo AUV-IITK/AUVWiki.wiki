@@ -22,3 +22,8 @@ git, vim, wifi module drivers.
 ## setup workspace
 clone auv repo and run `setup.sh` script
 followed by `build.sh` in utils folder.
+
+## install useful servers
+ftp, vnc server
+
+## install arduino ide
