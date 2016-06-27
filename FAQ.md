@@ -1,3 +1,6 @@
+### how to connect to xu4 or nuc?
+mostly the will have `openssh-server` and `avahi-daemon` installed. So you can ssh using `ssh -X <user>@<machine>.local`. In case of odroid it will generally be `ssh -X odroid@odroid-server.local`. Here `-X` is so that you can open xorg windows in your system i.e. gui of software u run on SSHed machine will open in your machine.
+***
 ###header files not found during "catkin_make" ?
 First make sure the header file is accesable in the include folders specified in `CMakeList.txt`. If the header is in some other package then make sure your package lists it as dependency in `CMakeList.txt` and `package.xml`  
 If that doesn't work then do `source ~/catkin_ws/devel/setup.bash`
