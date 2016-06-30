@@ -1,3 +1,6 @@
+### how to remove lint errors?
+`Lint` is a very important tool to maintain code standards. Lint will list the line number and the exact error that has to be fixed in each file. To remove lint errors run `format_xyz.sh` scripts in the `utils` folder one by one. Also install the relevant packages for it from `setup.sh` script. Format scripts will remove most of the errors, rest can be fixed manually. 
+***
 ### how to connect to xu4 or nuc?
 mostly the will have `openssh-server` and `avahi-daemon` installed. So you can ssh using `ssh -X <user>@<machine>.local`. In case of odroid it will generally be `ssh -X odroid@odroid-server.local`. Here `-X` is so that you can open xorg windows in your system i.e. gui of software u run on SSHed machine will open in your machine.
 ***
