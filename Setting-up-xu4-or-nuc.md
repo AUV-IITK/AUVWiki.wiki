@@ -1,3 +1,9 @@
+## get internet
+Add proxy to apt so that you can install other things
+```
+Acquire::http::proxy "http://user:password@nknproxy.iitk.ac.in:3128";
+Acquire::https::proxy "https://user:password@nknproxy.iitk.ac.in:3128";
+```
 ## install os
 for xu4 burn img to sd card / emmc card
 [instruction](http://odroid.com/dokuwiki/doku.php?id=en:odroid_flashing_tools)
