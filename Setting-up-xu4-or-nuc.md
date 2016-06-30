@@ -4,6 +4,9 @@ for xu4 burn img to sd card / emmc card
 for nuc installation is similar to laptop. Boot from a live usb to install os.  
 You can use `sudo tasksel` to choose between desktop environments and easily switch between lubuntu, kubuntu, gnome, lxde.
 
+## add user
+https://www.digitalocean.com/community/tutorials/how-to-add-delete-and-grant-sudo-privileges-to-users-on-a-debian-vps
+
 ## setup openssh server and gui
 `sudo apt-get install openssh-server`
 `sudo apt-get install lubuntu-desktop`
