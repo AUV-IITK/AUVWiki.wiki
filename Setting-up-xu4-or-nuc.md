@@ -34,7 +34,8 @@ clone auv repo and run `setup.sh` script
 followed by `build.sh` in utils folder.
 
 ## install useful servers
-ftp, vnc server
+ftp https://help.ubuntu.com/lts/serverguide/ftp-server.html,  
+vnc server https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-vnc-on-ubuntu-14-04
 
 ## install arduino ide
 `sudo apt-get install arduino`
