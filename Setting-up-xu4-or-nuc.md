@@ -31,3 +31,5 @@ followed by `build.sh` in utils folder.
 ftp, vnc server
 
 ## install arduino ide
+`sudo apt-get install arduino`
+Also add user to dialout group and install ros_serial_arduino
