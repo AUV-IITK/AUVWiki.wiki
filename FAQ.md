@@ -1,3 +1,6 @@
+### data is being published to some other topic than required ?
+Topic remapping can be used to rename topics but it can only be a part of launch file. [remap](http://wiki.ros.org/roslaunch/XML/remap)
+***
 ### ERROR: Clock skew detected, build may be incomplete ?
 Type the following command on the terminal, this solution is temporarily and need to be done on every boot.
 `sudo date MMDDhhyyyy.ss`
