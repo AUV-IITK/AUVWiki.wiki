@@ -1,3 +1,15 @@
+### ERROR: Clock skew detected, build may be incomplete ?
+Type the following command on the terminal, this solution is temporarily and need to be done on every boot.
+`sudo date MMDDhhyyyy.ss`
+Here MM is for the month, dd is for the date, hh is for the hour ,yyyy is for the current year and ss is for the seconds (you can put 00 seconds also)
+***
+### imu or arduino not running ?
+the `setup.sh` script adds custom udev rules to fix the path for navstik and arduino so that we don't have to do it manually on each run. Please check that you have a file `/etc/udev/rules.d/99-usb-serial.rules` with the correct rule. also the `idVendor` and `idProduct` will be different for each specific hardware so if we ever change to a different one we would have to update the rules.
+```
+# udev rules setup for imu
+echo 'SUBSYSTEM=="tty", ATTRS{idVendor}=="26ac", ATTRS{serial}=="0", ATTRS{idProduct}=="0010", SYMLINK+="navstik"' > /etc/udev/rules.d/99-usb-serial.rules
+```
+***
 ### how to remove lint errors?
 `Lint` is a very important tool to maintain code standards. Lint will list the line number and the exact error that has to be fixed in each file. To remove lint errors run `format_xyz.sh` scripts in the `utils` folder one by one. Also install the relevant packages for it from `setup.sh` script. Format scripts will remove most of the errors, rest can be fixed manually. 
 ***
