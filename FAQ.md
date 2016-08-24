@@ -1,3 +1,7 @@
+### If X server doesn't work over ssh
+List of random solutions that have empirically worked in the past:
+1. http://unix.stackexchange.com/questions/108679/x-client-forwarded-over-ssh-cannot-open-display-localhost11-0
+***
 ### data is being published to some other topic than required ?
 Topic remapping can be used to rename topics but it can only be a part of launch file. [remap](http://wiki.ros.org/roslaunch/XML/remap)
 ***
