@@ -27,7 +27,7 @@ Message: At the message level, we use [rostest](http://wiki.ros.org/rostest) to 
 ROS has established best [practices and policies](http://wiki.ros.org/UnitTesting) for writing and running tests.  
 Auv code is structured in layers, with each layer interacting with the other using `actionlib`. For testing each layer separately we use unit tests nodes which are part of the concerning layer itself.  
 ***
-# (_still missing_) Standardization
+# Standardization
 Code should use ROS services, follow guidelines for their use:  
 use [rosout](http://wiki.ros.org/rosout) for printing messages  
 uses the ROS [Clock](http://wiki.ros.org/Clock) for time-based routines
