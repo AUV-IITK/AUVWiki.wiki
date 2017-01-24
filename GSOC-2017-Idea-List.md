@@ -21,4 +21,4 @@
 ### 5. Inverse Kinematics using Machine Learning
 **Mentor** - Siddhartha Saxena  
 **Priority** - Low  
-**Description** - Path planning gives us the trajectory of the most efficient path but to move on that path we have to fire up our actuators and accelerate in the right direction. This is done by Inverse Kinematics ie. mapping displacement to actuator voltages. The project involves implementation of automatic calibration tools using machine learning algorithms like SVM for automatically calibrating these mappings using data from our Simulator for acquiring test data.
+**Description** - Path planning gives us the trajectory of the most efficient path but to move on that path we have to fire up our actuators and accelerate in the right direction. This is done by Inverse Kinematics ie. mapping displacement to actuator voltages. The project involves implementation of automatic calibration tools using machine learning algorithms like SVM for automatically calibrating these mappings using simulator for acquiring test data.
