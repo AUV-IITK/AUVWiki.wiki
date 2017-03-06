@@ -6,7 +6,7 @@ A list of software that are required:
 4. [ROS Indigo](http://wiki.ros.org/indigo) (In full desktop version, Gazebo 2 gets installed so uninstall that package after the complete installation *)
 5. [OpenCV 2.4.3](http://docs.opencv.org/2.4/doc/tutorials/introduction/linux_install/linux_install.html)
 6. [Arduino](https://www.arduino.cc/en/Guide/Linux) (won't work if you install from ubuntu store)
-7. Gazebo 7 with ROS
+7. [Gazebo 7 with ROS Indigo](https://github.com/AUV-IITK/AUVWiki/wiki/Installing-gazebo)
 
 A list of ROS Packages required:
 
