@@ -10,8 +10,7 @@ For interested developers, kindly go through the [Developer's Guide](https://git
 1. [Reasons to choose BSD licence](https://github.com/AUV-IITK/AUVWiki/wiki/Reasons-to-choose-BSD-licence)
 2. [Reasons to choose single repository structure for version control
 ](https://github.com/AUV-IITK/AUVWiki/wiki/Reasons-to-choose-single-repository-structure-for-version-control)
-3. [Softwares need to be install to run the code
-](https://github.com/AUV-IITK/AUVWiki/wiki/Softwares-need-to-be-install-to-run-the-code)
+3. [Installation Guide to Software and Packages Required](https://github.com/AUV-IITK/AUVWiki/wiki/Installation-Guide-to-Software-and-Packages-Required)
 4. [Setting up Odroid XU4 or Intel NUC](https://github.com/AUV-IITK/AUVWiki/wiki/Setting-up-xu4-or-nuc)
 5. [Frequently Asked Questions (FAQs)](https://github.com/AUV-IITK/AUVWiki/wiki/FAQ)
 6. [Useful alias for ROS] (https://github.com/AUV-IITK/AUVWiki/wiki/Useful-alias-for-ros)
