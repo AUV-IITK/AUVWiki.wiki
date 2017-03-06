@@ -10,7 +10,7 @@ A list of software that are required:
 
 A list of ROS Packages required:
 
-1. [rosserial](http://wiki.ros.org/rosserial) arduino 
+1. [rosserial arduino](https://github.com/AUV-IITK/AUVWiki/wiki/Setting-up-rosserial_arduino) 
 2. [rosserial](http://wiki.ros.org/rosserial) python 
 
 After above installation is complete, run the [`setup.sh`](https://github.com/AUV-IITK/auv/blob/master/utils/setup.sh) script two times (first normally and then with `sudo`). After that execute the [`build.sh`](https://github.com/AUV-IITK/auv/blob/master/utils/build.sh) script.
