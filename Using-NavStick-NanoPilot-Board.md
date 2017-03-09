@@ -49,10 +49,14 @@ The NanoPilot we use came with [NavStick IvyPro](http://wiki.navstik.org/doku.ph
 Hit Enter and then type `usb` to see nine different outputs.
 6. After this, cource your environment and run the rosnode `yawDirect` in the IMU package, to see the yaw output only.
 
-## Formula used to determine roll,yaw and pitch
+## Formula used to determine roll, yaw and pitch
+
+Suppose principle axis are denoted by e0, e1 and e2 for a 3-D system, then the readings from the accelerometer can be defined as [acc0, acc1, acc2] and magnetomter measurements with e0, e1 and e2 axis as [mag0, mag1, mag2] respectively.
 
 yaw = -atan2(mag1,mag0)
+
 pitch = atan2(acc1,sqrt(acc2*acc2+acc0*acc0))
+
 roll = atan2(acc0,sqrt(acc2*acc2+acc1*acc1))	
 
 # Frequently Faced Problems
@@ -66,6 +70,11 @@ This problem arises when your user does not belong to dialout group. Use the fol
 3. __`“Device is locked”` error comes.__ 
 If the minicon did not shut down properly the last time it was closed, this problem occurs. The lock is stored as a temporary file which can be removed by:
 `rm /var/tmp/LOCK..ttyACM0` or `rm /var/lock/LOCK..ttyACM0`
+
+# Future Work To DO
+
+1. Improve the measurements from the sensors by finding out the various noises that occur in an INS system, mainly random walk. 
+2. Implement Kalman Filter Algorithm to get a best estimate over the orientation of the robot from the gyroscope and magnetometer together.
 
 # References
 [1] [Introduction to IMU, Oliver J. Woodman](https://www.cl.cam.ac.uk/techreports/UCAM-CL-TR-696.pdf)
