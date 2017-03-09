@@ -46,8 +46,8 @@ The NanoPilot we use came with [NavStick IvyPro](http://wiki.navstik.org/doku.ph
 5. Depending on which file you find, type the following command: 
 `sudo minicom -D /dev/ttyACMk -b 115200` (where k is the number at the end of ttyACM, example: ttyACM0)
 
-Hit Enter and then type `usb` to see nine different outputs.
-6. After this, cource your environment and run the rosnode `yawDirect` in the IMU package, to see the yaw output only.
+6. Hit Enter and then type `usb` to see nine different outputs.
+7. After this, cource your environment and run the rosnode `yawDirect` in the IMU package, to see the yaw output only.
 
 ## Formula used to determine roll, yaw and pitch
 
