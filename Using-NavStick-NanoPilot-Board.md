@@ -59,7 +59,7 @@ pitch = atan2(acc1,sqrt(acc2*acc2+acc0*acc0))
 
 roll = atan2(acc0,sqrt(acc2*acc2+acc1*acc1))	
 
-# Frequently Faced Problems
+## Frequently Faced Problems
 
 1. __Command line does not appear after pressing enter in minicom.__ 
 This problem occurs when the two IMU boards (NanoPilot and IvyPro board) are not connected properly together. 
