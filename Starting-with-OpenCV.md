@@ -34,5 +34,5 @@ Now for finding distances via Stereo Input, a popular method used is Triangulari
 https://courses.cs.washington.edu/courses/cse455/09wi/Lects/lect16.pdf
 http://www.dis.uniroma1.it/~iocchi/stereo/triang.html 
 
-Now for detecting the pattern, i.e. a cross or square for the marker dropper task, Neural Networks seem like the best solution hence the following tutorial about deep learning can be quite useful (at least chapter 1) http://neuralnetworksanddeeplearning.com/chap1.html
+Now for detecting the pattern, i.e. a cross or square for the marker dropper task, Neural Networks seem like the best solution hence [this](http://neuralnetworksanddeeplearning.com/chap1.html) tutorial about deep learning can be quite useful (at least chapter 1) 
 
