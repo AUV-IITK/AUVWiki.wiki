@@ -48,11 +48,90 @@ uses the ROS [Clock](http://wiki.ros.org/Clock) for time-based routines
 # Large data files
 Large files (anything over 1MB, really) often don't belong in the auv repositories, especially if they are just used for tests. These large files affect the time that it takes to checkout the repository.
 
-#  (_still missing_) Naming Convention
+***
+
+#  Naming Convention
 Please refer to [ROS CppStyleGuide](http://wiki.ros.org/CppStyleGuide#Naming) and [ROS Conventions](http://wiki.ros.org/ROS/Patterns/Conventions#Naming_ROS_Resources).
+
+Avoid using any sort of Hungarian notation on names and "_ptr" on pointers.
+
+| **Code Element** | **Style** | **Comment** |
+| --- | --- | --- |
+| Namespace | under\_scored | Differentiate from class names |
+| Class name | CamelCase | To differentiate from STL types which ISO recommends (do not use "C" or "T" prefixes) |
+| Function name | camelCase | Lower case start is almost universal except for .Net world |
+| Parameters/Locals | under\_scored | Vast majority of standards recommends this because \_ is more readable to C++ crowd (although not much to Java/.Net crowd) |
+| Member variables | under\_scored\_with\_ | The prefix \_ is heavily discouraged as ISO has rules around reserving \_identifiers, so we recommend suffix instead |
+| Enums and its members | CamelCase | Most except very old standards agree with this one |
+| Globals | g\_under\_scored | You shouldn't have these in first place! |
+| Constants | UPPER\_CASE | Very contentious and we just have to pick one here, unless if is a private constant in class or method, then use naming for Members or Locals |
+| File names | Match case of class name in file | Lot of pro and cons either way but this removes inconsistency in auto generated code (important for ROS) |
+
+## Header Files
+
+Use a namespace qualified #ifdef to protect against multiple inclusion:
+
+```
+#ifndef msr_airsim_MyHeader_hpp
+#define msr_airsim_MyHeader_hpp
+
+//--your code
+
+#endif
+```
+
+The reason we don't use #pragma once is because it's not supported if same header file exists at multiple places (which might be possible under ROS build system!).
+
+## Bracketing
+
+Inside function or method body place curly bracket on same line. 
+Outside that the Namespace, Class and methods levels use separate line.
+This is called [K&amp;R style](https://en.wikipedia.org/wiki/Indent_style#K.26R_style) and its variants are widely used in C++ vs other styles which are more popular in other languages. 
+Notice that curlies are not required if you have single statement, but complex statements are easier to keep correct with the braces.
+
+```
+int main(int argc, char* argv[])
+{
+     while (x == y) {
+        f0();
+        if (cont()) {
+            f1();
+        } else {
+            f2();
+            f3();
+        }
+        if (x > 100)
+            break;
+    }
+}
+```
+
+## Const and References
+
+Religiously review all non-scalar parameters you declare to be candidate for const and references. If you are coming from languages such as C#/Java/Python,
+the most often mistake you would make is to pass parameters by value instead of `const T&;` Especially most of the strings, vectors and maps you want to 
+pass as `const T&;` (if they are readonly) or `T&` (if they are writable). Also add `const` suffix to methods as much as possible.
+
+## Overriding
+When overriding virtual method, use override suffix.
+
+
+## Pointers
+
+This is really about memory management.  A simulator has much performance cricial code, so we try and avoid overloading the memory manager
+with lots of calls to new/delete.  We also want to avoid too much copying of things on the stack, so we pass things by reference when ever possible.
+But when the object really needs to live longer than the call stack you often need to allocate that object on
+the heap, and so you have a pointer.  Now, if management of the lifetime of that object is going to be tricky we recommend using 
+[C++ 11 smart pointers](https://cppstyle.wordpress.com/c11-smart-pointers/). 
+But smart pointers do have a cost, so don’t use them blindly everywhere.  For private code 
+where performance is paramount, raw pointers can be used.  Raw pointers are also often needed when interfacing with legacy systems
+that only accept pointer types, for example, sockets API.  But we try to wrap those legacy interfaces as
+much as possible and avoid that style of programming from leaking into the larger code base.  
+
+Religiously check if you can use const everywhere, for example, `const float * const xP`. Avoid using prefix or suffix to indicate pointer types in variable names, i.e. use `my_obj` instead of `myobj_ptr` except in cases where it might make sense to differentiate variables better, for example, `int mynum = 5; int* mynum_ptr = mynum;`
   
-Other than following ROS naming convention:
-* Topics and nodes should be names keeping in mind the ros namespace. For keeping it noob friendly, global names should be assigned to nodes and topics.  
+Other than that. follow the following ROS naming convention:
+* Topics and nodes should be names keeping in mind the `ros namespace`. For keeping it noob friendly, global names should be assigned to nodes and topics.  
 * Package folder name should be same as package name.  
 * Node file name, executable name and ros node name should be same.  
 * Dynamic Reconfigure cfg files should be related to what it helps configuring.  
