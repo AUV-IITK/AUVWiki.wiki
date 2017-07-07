@@ -129,8 +129,9 @@ that only accept pointer types, for example, sockets API.  But we try to wrap th
 much as possible and avoid that style of programming from leaking into the larger code base.  
 
 Religiously check if you can use const everywhere, for example, `const float * const xP`. Avoid using prefix or suffix to indicate pointer types in variable names, i.e. use `my_obj` instead of `myobj_ptr` except in cases where it might make sense to differentiate variables better, for example, `int mynum = 5; int* mynum_ptr = mynum;`
-  
-Other than that. follow the following ROS naming convention:
+
+## ROS Naming Convention  
+
 * Topics and nodes should be names keeping in mind the `ros namespace`. For keeping it noob friendly, global names should be assigned to nodes and topics.  
 * Package folder name should be same as package name.  
 * Node file name, executable name and ros node name should be same.  
