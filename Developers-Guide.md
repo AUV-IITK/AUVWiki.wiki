@@ -1,3 +1,5 @@
+Use [ usual steps](https://akrabat.com/the-beginners-guide-to-contributing-to-a-github-project/) to make changes into the project just like other GitHub projects.
+
 # Code style
 * _Cpp_ follow ROS [Cpp Style Guide](http://wiki.ros.org/CppStyleGuide) rigorously.  
 * _CMake_ follow Caktin [CMake Style Guide](http://docs.ros.org/jade/api/catkin/html/user_guide/standards.html).  
