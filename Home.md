@@ -13,4 +13,4 @@ For interested developers, kindly go through the [Developer's Guide](https://git
 3. [Installation Guide to Software and Packages Required](https://github.com/AUV-IITK/AUVWiki/wiki/Installation-Guide-to-Software-and-Packages-Required)
 4. [Setting up Odroid XU4 or Intel NUC](https://github.com/AUV-IITK/AUVWiki/wiki/Setting-up-xu4-or-nuc)
 5. [Frequently Asked Questions (FAQs)](https://github.com/AUV-IITK/AUVWiki/wiki/FAQ)
-6. [Useful alias for ROS] (https://github.com/AUV-IITK/AUVWiki/wiki/Useful-alias-for-ros)
+6. [Useful alias for ROS](https://github.com/AUV-IITK/AUVWiki/wiki/Useful-alias-for-ros)
