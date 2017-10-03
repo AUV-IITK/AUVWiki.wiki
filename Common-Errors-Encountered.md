@@ -1,5 +1,9 @@
 ## Errors during repo running
 
+### Connection Refused in Cheese
+1. First check the where the camera is mounted: `cd /dev/vi<TAB>`, 
+2. Change the permissions by: `sudo chmod 777 /dev/vi<TAB>`
+
 ### During GUI running
 1. Make sure that the python code is indented properly.
 2. Source your catkin workspace.
