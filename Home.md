@@ -4,22 +4,25 @@ This wiki is updated regularly by the [team members](https://github.com/orgs/AUV
  
 For interested developers, kindly go through the [Developer's Guide](https://github.com/AUV-IITK/AUVWiki/wiki/Developers-Guide).
 
-#Index
-(incomplete) Categorize into design document, tutorial, information. 
+## Index
 
-1. [Reasons to choose BSD licence](https://github.com/AUV-IITK/AUVWiki/wiki/Reasons-to-choose-BSD-licence)
-2. [Reasons to choose single repository structure for version control
-](https://github.com/AUV-IITK/AUVWiki/wiki/Reasons-to-choose-single-repository-structure-for-version-control)
-3. [Installation Guide to Software and Packages Required](https://github.com/AUV-IITK/AUVWiki/wiki/Installation-Guide-to-Software-and-Packages-Required)
-4. [Setting up Odroid XU4 or Intel NUC](https://github.com/AUV-IITK/AUVWiki/wiki/Setting-up-xu4-or-nuc)
-5. [Frequently Asked Questions (FAQs)](https://github.com/AUV-IITK/AUVWiki/wiki/FAQ)
-6. [Useful alias for ROS](https://github.com/AUV-IITK/AUVWiki/wiki/Useful-alias-for-ros)
-7. [Running the Repository](https://github.com/AUV-IITK/AUVWiki/wiki/Running-the-Repository-on-Varun)
-8. [ROS on arduino](https://github.com/AUV-IITK/AUVWiki/wiki/ROS-on-arduino)
-9. [Building the Repository](https://github.com/AUV-IITK/AUVWiki/wiki/Building-the-repository)
-10. [Installing Ubuntu on mac](https://github.com/AUV-IITK/AUVWiki/wiki/Installing-ubuntu-in-mac)
-11. [Common Errors](https://github.com/AUV-IITK/AUVWiki/wiki/Errors-Encountered)
-12. [Adding the Actionlib](https://github.com/AUV-IITK/AUVWiki/wiki/Adding-Actionlib)
-13. [Adding the Dynamic-reconfig](https://github.com/AUV-IITK/AUVWiki/wiki/Adding-dynamic_reconfig)
-14. [Calibrating PID constants](https://github.com/AUV-IITK/AUVWiki/wiki/Calibrate-PID-constants-for-motion-library)
-15. [Setting up rosserial](https://github.com/AUV-IITK/AUVWiki/wiki/Setting-up-rosserial_arduino)
+1. [Developer's Guide](https://github.com/AUV-IITK/AUVWiki/wiki/Developers-Guide)
+2. __Insights__ 
+    * [Reasons to choose BSD licence](https://github.com/AUV-IITK/AUVWiki/wiki/Reasons-to-choose-BSD-licence)
+    * [Reasons to choose single repository structure for version control](https://github.com/AUV-IITK/AUVWiki/wiki/Reasons-to-choose-single-repository-structure-for-version-control)
+3. __Setting- Up__
+    * [Installation Guide to Software and Packages Required](https://github.com/AUV-IITK/AUVWiki/wiki/Installation-Guide-to-Software-and-Packages-Required)
+    * [Setting up Odroid XU4 or Intel NUC](https://github.com/AUV-IITK/AUVWiki/wiki/Setting-up-xu4-or-nuc)
+    * [Installing Ubuntu on Mac](https://github.com/AUV-IITK/AUVWiki/wiki/Installing-ubuntu-in-mac)
+    * [Useful alias for ROS](https://github.com/AUV-IITK/AUVWiki/wiki/Useful-alias-for-ros)
+4. __Tutorials__
+    * [Setting up rosserial](https://github.com/AUV-IITK/AUVWiki/wiki/Setting-up-rosserial_arduino)
+    * [ROS on Arduino](https://github.com/AUV-IITK/AUVWiki/wiki/ROS-on-arduino)
+    * [Adding the Actionlib](https://github.com/AUV-IITK/AUVWiki/wiki/Adding-Actionlib)
+    * [Adding the Dynamic-reconfig](https://github.com/AUV-IITK/AUVWiki/wiki/Adding-dynamic_reconfig)
+    * [Calibrating PID constants](https://github.com/AUV-IITK/AUVWiki/wiki/Calibrate-PID-constants-for-motion-library)
+5. [Building the Repository](https://github.com/AUV-IITK/AUVWiki/wiki/Building-the-repository)
+6. [Running the Repository](https://github.com/AUV-IITK/AUVWiki/wiki/Running-the-Repository-on-Varun)
+7. [Common Errors](https://github.com/AUV-IITK/AUVWiki/wiki/Errors-Encountered)
+8. [Frequently Asked Questions (FAQs)](https://github.com/AUV-IITK/AUVWiki/wiki/FAQ)
+
