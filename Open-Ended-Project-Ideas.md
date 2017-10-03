@@ -3,7 +3,7 @@
 **Priority** - High  
 **Description** - Write gazebo plugins for improving simulator for underwater robotics. Improve robot SDF model design and add underwater random forces to simulate water flow current.
 
-### 2. Vehicle data display
+### 2. Vehicle Data Display
 **Mentor** - Shikher Verma  
 **Priority** - Medium  
 **Description** - Expose current position and other information as a web page (maybe also as api) which users can open to view visual stats. Keep in mind that the connection is very unreliable so it should adhere to the rules of progressive web apps to work flawlessly.
