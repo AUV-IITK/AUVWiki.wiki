@@ -9,7 +9,7 @@
 **Description** - Expose current position and other information as a web page (maybe also as api) which users can open to view visual stats. Keep in mind that the connection is very unreliable so it should adhere to the rules of progressive web apps to work flawlessly.
 
 ### 3. Port CV Algorithms to OpenCV 3
-**Mentor** - Jayant Bhatia  
+**Mentor** - Jayant Agarwal  
 **Priority** - Medium  
 **Description** - Improve Computer vision algorithms and port existing ones to OpenCV 3. Currently our software depends on OpenCV 2 because that is officially supported by ROS but the next version of ROS will shift to OpenCV 3 and so should we.
 
