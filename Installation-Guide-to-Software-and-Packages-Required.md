@@ -1,4 +1,8 @@
-A list of software that are required:
+A useful installation, by one of our developers ([Mayank Mittal](https://github.com/Mayankm96)), to setup your ubuntu is available [here](https://github.com/Mayankm96/setup-ubuntu). It might come in handy! 
+
+#### List of software we use frequently are as follows:
+
+The list below has been updated as per the code version in December 2016. 
 
 1. [Ubuntu 14.04 LTS](http://releases.ubuntu.com/14.04/) (Other versions might not support *)
 2. [Git](https://help.ubuntu.com/lts/serverguide/git.html)
@@ -8,11 +12,11 @@ A list of software that are required:
 6. [Arduino](https://www.arduino.cc/en/Guide/Linux) (won't work if you install from ubuntu store)
 7. [Gazebo 7 with ROS Indigo](https://github.com/AUV-IITK/AUVWiki/wiki/Installing-gazebo)
 
-A list of ROS Packages required:
-
+#### List of ROS Packages required:
 1. [rosserial arduino](https://github.com/AUV-IITK/AUVWiki/wiki/Setting-up-rosserial_arduino) 
 2. [rosserial](http://wiki.ros.org/rosserial) python 
 
 After above installation is complete, run the [`setup.sh`](https://github.com/AUV-IITK/auv/blob/master/utils/setup.sh) script two times (first normally and then with `sudo`). After that execute the [`build.sh`](https://github.com/AUV-IITK/auv/blob/master/utils/build.sh) script.
 
-*__Note:__ Above list has been updated as per the code version in December 2016. 
+
+
