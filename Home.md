@@ -25,7 +25,7 @@ For interested developers, kindly go through the [Developer's Guide](https://git
     * [Adding the Actionlib](https://github.com/AUV-IITK/AUVWiki/wiki/Adding-Actionlib)
     * [Adding the Dynamic-reconfig](https://github.com/AUV-IITK/AUVWiki/wiki/Adding-dynamic_reconfig)
     * [Starting with OpenCV](https://github.com/AUV-IITK/AUVWiki/wiki/Starting-with-OpenCV)
-5. Understanding the Code
+5. __Understanding the Code__
     * [Setting up Motion Library Packages](https://github.com/AUV-IITK/AUVWiki/wiki/Setting-up-the-Motion-Library-Packages)
     * [Calibrating PID constants](https://github.com/AUV-IITK/AUVWiki/wiki/Calibrate-PID-constants-for-motion-library)
     * [Using Gazebo for simulating AUV](https://github.com/AUV-IITK/AUVWiki/wiki/Using-Gazebo-for-simulating-AUV)  (incomplete)
@@ -34,6 +34,6 @@ For interested developers, kindly go through the [Developer's Guide](https://git
 7. [Running the Repository](https://github.com/AUV-IITK/AUVWiki/wiki/Running-the-Repository-on-Varun)
 8. [Common Errors Enconutered](https://github.com/AUV-IITK/AUVWiki/wiki/Common-Errors-Encountered)
 9. [Frequently Asked Questions (FAQs)](https://github.com/AUV-IITK/AUVWiki/wiki/FAQ)
-10. Miscellaneous Documentation
+10. __Miscellaneous Documentation__
     * [Swimming Pool Testing Permission](https://github.com/AUV-IITK/AUVWiki/wiki/Swimming-Pool-Testing-Permission)
 
