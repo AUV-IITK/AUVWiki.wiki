@@ -32,8 +32,7 @@ For interested developers, kindly go through the [Developer's Guide](https://git
     * [Using NavStick NanoPilot Board](https://github.com/AUV-IITK/AUVWiki/wiki/Using-NavStick-NanoPilot-Board)
 6. [Building the Repository](https://github.com/AUV-IITK/AUVWiki/wiki/Building-the-repository)
 7. [Running the Repository](https://github.com/AUV-IITK/AUVWiki/wiki/Running-the-Repository-on-Varun)
-8. [Common Errors Enconutered](https://github.com/AUV-IITK/AUVWiki/wiki/Common-Errors-Encountered)
-9. [Frequently Asked Questions (FAQs)](https://github.com/AUV-IITK/AUVWiki/wiki/FAQ)
-10. __Miscellaneous Documentation__
+8. __Miscellaneous Documentation__
     * [Swimming Pool Testing Permission](https://github.com/AUV-IITK/AUVWiki/wiki/Swimming-Pool-Testing-Permission)
-
+9. [Common Errors Enconutered](https://github.com/AUV-IITK/AUVWiki/wiki/Common-Errors-Encountered)
+10. [Frequently Asked Questions (FAQs)](https://github.com/AUV-IITK/AUVWiki/wiki/FAQ)
