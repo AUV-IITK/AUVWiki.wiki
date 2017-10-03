@@ -35,5 +35,5 @@ For interested developers, kindly go through the [Developer's Guide](https://git
 8. [Common Errors Enconutered](https://github.com/AUV-IITK/AUVWiki/wiki/Common-Errors-Encountered)
 9. [Frequently Asked Questions (FAQs)](https://github.com/AUV-IITK/AUVWiki/wiki/FAQ)
 10. Miscellaneous Documentation
-   * [Swimming Pool Testing Permission](https://github.com/AUV-IITK/AUVWiki/wiki/Swimming-Pool-Testing-Permission)
+    * [Swimming Pool Testing Permission](https://github.com/AUV-IITK/AUVWiki/wiki/Swimming-Pool-Testing-Permission)
 
