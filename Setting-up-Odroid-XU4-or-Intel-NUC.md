@@ -1,3 +1,7 @@
+__NOTE:__ This page is now depracted. Kindly check the other documentations present.
+
+The following are the steps required to setup the microprocessor: Odroid XU4 or Intel NUC for mobile systems
+
 ## get internet
 Add proxy to apt so that you can install other things
 ```
@@ -15,15 +19,18 @@ You can use `sudo tasksel` to choose between desktop environments and easily swi
 add to sudoes https://www.digitalocean.com/community/tutorials/how-to-create-a-sudo-user-on-ubuntu-quickstart
 
 ## setup openssh server and gui
-`sudo apt-get install openssh-server`
+
+1sudo apt-get install openssh-server`
 `sudo apt-get install lubuntu-desktop`
 or run `sudo tasksel` and select options for servers and lubuntu.
 
 ## install ros and opencv
-For Ros follow instruction on website.
-For opencv use `sudo apt-get install libopencv-dev`
+
+For ROS follow instruction on website.
+For openCV use `sudo apt-get install libopencv-dev`
 
 ## install other important softwares
+
 avahi daemon for ease in ssh  
 git, vim, wifi module drivers.
 
