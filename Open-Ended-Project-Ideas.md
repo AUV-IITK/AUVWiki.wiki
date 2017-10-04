@@ -1,3 +1,7 @@
+## __NOTE:__ This post is being maintained over the projects-board available [here](https://github.com/AUV-IITK/auv2017/projects). Feel free to check it out over there to stay updated! ;)
+
+---
+
 ### 1. Improve Simulator Support
 **Mentor** - Shikher Verma  
 **Priority** - High  
