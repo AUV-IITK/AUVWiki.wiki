@@ -9,6 +9,7 @@ For interested developers, kindly go through the [Developer's Guide](https://git
 1. __For Contributors__ 
     * [Developer's Guide](https://github.com/AUV-IITK/AUVWiki/wiki/Developers-Guide)
     * [Open Ended Project Ideas](https://github.com/AUV-IITK/AUVWiki/wiki/Open-Ended-Project-Ideas)
+    * [Documentation Template for Packages](https://github.com/AUV-IITK/AUVWiki/wiki/Template-for-Documentation-of-Packages)
 2. __Insights__ 
     * [Reasons to choose BSD licence](https://github.com/AUV-IITK/AUVWiki/wiki/Reasons-to-choose-BSD-licence)
     * [Reasons to choose single repository structure for version control](https://github.com/AUV-IITK/AUVWiki/wiki/Reasons-to-choose-single-repository-structure-for-version-control)
