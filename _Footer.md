@@ -1,1 +1,1 @@
-Moderators: [Mayank Mittal](github.com/Mayankm96), [Shikher Verma](https://github.com/shikherverma), [Suryansh Agarwal](https://github.com/Suryansh470). [AUV-IITK](https://github.com/AUV-IITK/AUVWiki/wiki)
+Moderators: [Mayank Mittal](github.com/Mayankm96), [Shikher Verma](https://github.com/shikherverma), [Suryansh Agarwal](https://github.com/Suryansh470) . [AUV-IITK](https://github.com/AUV-IITK/AUVWiki/wiki)
