@@ -24,7 +24,7 @@ This comprises of the installation procedure and the installation links for the 
 This comprises of the links or the exact tutorials to implement that package in the code and how to link it through our existing nodes. Instructions to build the package
 
 ## 4. Nodes in the package 
-Explain purpose of each node (in 50 words). Along with that make a table that includes the topics that are subsribed to and the topic to which data is ppublishded that is published. Mention also the topic datatype. Also write about the paramter stuff, congif stuff, which ndoe requires dnamic reconfig.....Could go into the tutorials........... 
+Explain purpose of each node (in 50 words). Along with that make a table that includes the topics that are subscribed to and the topic to which data is published. Mention also the topic datatype. Also write about the parameter stuff, config stuff, which node requires dynamic reconfig.....Could go into the tutorials........... 
 
 ## 5. Running the package
 
