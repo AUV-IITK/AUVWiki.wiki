@@ -12,4 +12,4 @@ the newly calibrated values.
 
 4. There are other parameters like `save` and `threshold` which are used to save and allow the thresholding respectively.
 
-5. To know how to calibrate the values refer to this [link].
+5. To know how to calibrate the values refer to this [link](https://github.com/AUV-IITK/AUVWiki/wiki/Calibrating-the-parameters-in-task_buoy).
