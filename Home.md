@@ -26,6 +26,7 @@ For interested developers, kindly go through the [Developer's Guide](https://git
     * [Adding the Actionlib](https://github.com/AUV-IITK/AUVWiki/wiki/Adding-Actionlib)
     * [Adding the Dynamic-reconfig](https://github.com/AUV-IITK/AUVWiki/wiki/Adding-dynamic_reconfig)
     * [Starting with OpenCV](https://github.com/AUV-IITK/AUVWiki/wiki/Starting-with-OpenCV)
+    * [ROS Bagfiles](https://github.com/AUV-IITK/AUVWiki/wiki/Record-and-replay-Bagfiles-in-ROS)
 5. __Understanding the Code__
     * [Setting up Motion Library Packages](https://github.com/AUV-IITK/AUVWiki/wiki/Setting-up-the-Motion-Library-Packages)
     * [Calibrating PID constants](https://github.com/AUV-IITK/AUVWiki/wiki/Calibrate-PID-constants-for-motion-library)
