@@ -15,3 +15,19 @@
 
 ### ZSH corrupt file
 1. Run the commands ```$mv .zsh_history .zsh_history_bad``` then ```$strings .zsh_history_bad > .zsh_history``` and ```$fc -R .zsh_history```.
+
+
+
+
+
+
+
+
+### Error related to segmentation fault
+In computing, a segmentation fault (often shortened to segfault) or access violation is a fault,
+or failure condition, raised by hardware with memory protection, notifying an operating system (OS), that the software has attempted to access a restricted area of memory (a memory access violation). 
+
+1. One way is to print something after every code block where there is a possibility of error.By doing this, one can know after which code block there is problem and then resolve it.
+
+    **NOTE**: A precaution that one should take is that one must not do anything with the subscribed image from the topic with the command ```newframe = cv_bridge::toCvShare(msg, "bgr8")->image``` in any ```task_handler``` node,
+because anything changed to it will also change the raw ros image which we are getting from the topic ,which results into a segmentation fault.
