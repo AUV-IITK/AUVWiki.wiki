@@ -32,6 +32,7 @@ For interested developers, kindly go through the [Developer's Guide](https://git
     * [Calibrating PID constants](https://github.com/AUV-IITK/AUVWiki/wiki/Calibrate-PID-constants-for-motion-library)
     * [Using Gazebo for simulating AUV](https://github.com/AUV-IITK/AUVWiki/wiki/Using-Gazebo-for-simulating-AUV)  (incomplete)
     * [Using NavStick NanoPilot Board](https://github.com/AUV-IITK/AUVWiki/wiki/Using-NavStick-NanoPilot-Board)
+    * [Image Pipeline, Processing and Algorithms](https://github.com/AUV-IITK/AUVWiki/wiki/Image-Pipeline)
 6. [Building the Repository](https://github.com/AUV-IITK/AUVWiki/wiki/Building-the-repository)
 7. [Running the Repository](https://github.com/AUV-IITK/AUVWiki/wiki/Running-the-Repository-on-Varun)
 8. __Miscellaneous Documentation__
