@@ -17,3 +17,5 @@ Maintainers:[Suryansh Agarwal](https://github.com/Suryansh470), [Akash Kumar Sin
 Now for playing back the rosbag file run ```rosbag play <your bagfile>```
 
 **NOTE:** All the data recorded will be published on the specified topic.
+
+For tutorials, click [here](http://wiki.ros.org/ROS/Tutorials/Recording%20and%20playing%20back%20data)
