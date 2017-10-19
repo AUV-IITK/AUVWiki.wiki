@@ -35,5 +35,5 @@ For interested developers, kindly go through the [Developer's Guide](https://git
 7. [Running the Repository](https://github.com/AUV-IITK/AUVWiki/wiki/Running-the-Repository-on-Varun)
 8. __Miscellaneous Documentation__
     * [Swimming Pool Testing Permission](https://github.com/AUV-IITK/AUVWiki/wiki/Swimming-Pool-Testing-Permission)
-9. [Common Errors Enconutered](https://github.com/AUV-IITK/AUVWiki/wiki/Common-Errors-Encountered)
+9. [Common Errors Encountered](https://github.com/AUV-IITK/AUVWiki/wiki/Common-Errors-Encountered)
 10. [Frequently Asked Questions (FAQs)](https://github.com/AUV-IITK/AUVWiki/wiki/FAQ)
