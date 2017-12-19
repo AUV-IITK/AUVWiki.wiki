@@ -1,4 +1,4 @@
-Maintainers: [Suryansh Agarwal](https://github.com/Suryansh470), [Akash Kumar Singh](https://github.com/ksakash)
+Maintainers: [Akash Kumar Singh](https://github.com/ksakash)
 
 # IMAGE PIPELINE
 
@@ -8,7 +8,7 @@ We use OpenCV-2.4.9 library for doing all of our image processing tasks.
 
 Pre-processing process filters out any noise that might occur due to changes in water and lighting conditions. It essentially includes all the image enhancement techniques such as contrast correction, white balancing, noise reduction etc.
 
-This contains all the filters which are applied to improve the quality of underwater images and noise reduction techniques for reducing the colored noise, then thesholding it. We need to extract every part of the image that is important w.r.t to the task, i.e. the highlighted picture of the targets, is brought to the foreground and the rest goes into the background.
+This contains all the filters which are applied to improve the quality of underwater images and noise reduction techniques for reducing the colored noise, then thresholding it. We need to extract every part of the image that is important w.r.t to the task, i.e. the highlighted picture of the targets, is brought to the foreground and the rest goes into the background.
 
 Since the underwater images are degraded so the image enhancement techniques are applied to make the target clearly visible, colors distinguishable, and a little color uniformity for easy thresholding.
 
@@ -26,15 +26,15 @@ Then the bilateral filter is applied to remove the colored noise preserving the 
 
 ## White balance for removing color casts
 
-[White balancing](https://gist.github.com/tomykaira/94472e9f4921ec2cf582) is an important processing step that aims to enhance the image appearance by discarding unwanted color casts, due to various illuminant.
+[White balancing](https://gist.github.com/tomykaira/94472e9f4921ec2cf582) is an important processing step that aims to enhance the image appearance by discarding unwanted color casts, due to the various illuminant.
 
 After this bilateral filter is again applied to remove the noise.
 
-To reduce the noise in thresholded image, Image Morphology is used. Image Morphology is often done on binary images that result from thresholding. 
+To reduce the noise in the thresholded image, Image Morphology is used. Image Morphology is often done on binary images that result from thresholding. 
 The [`dilation()`](http://docs.opencv.org/2.4/doc/tutorials/imgproc/erosion_dilatation/erosion_dilatation.html/)
 function is applied which computes a local maximum over the area of the kernel.
-In general, whereas dilation expands region A, [`erosion()`](http://docs.opencv.org/2.4/doc/tutorials/imgproc/erosion_dilatation/erosion_dilatation.html) reduces region A. Moreover, dilation will tend to smooth concavities and erosion will tend to smooth away protrusions. So, combination of erosion and dilation operations are used to reduce the noise according to the specific tasks.
+In general, whereas dilation expands region A, [`erosion()`](http://docs.opencv.org/2.4/doc/tutorials/imgproc/erosion_dilatation/erosion_dilatation.html) reduces region A. Moreover, dilation will tend to smooth concavities and erosion will tend to smooth away protrusions. So, a combination of erosion and dilation operations are used to reduce the noise according to the specific tasks.
 
-The [`findContours()`](http://docs.opencv.org/2.4/modules/imgproc/doc/structural_analysis_and_shape_descriptors.html?highlight=findcontours#findcontours) function is used to find the contours in the image through which we will get all the relevant information about our targets like its centre, contour area, contour centre, etc.
+The [`findContours()`](http://docs.opencv.org/2.4/modules/imgproc/doc/structural_analysis_and_shape_descriptors.html?highlight=findcontours#findcontours) function is used to find the contours in the image through which we will get all the relevant information about our targets like its center, contour area, contour center, etc.
 
-After this task specific algorithms are applied to get the information about the task like coordinates, contour area and centre of contour.
+After this, task-specific algorithms are applied to get the information about the task like coordinates, contour area and center of contour.
